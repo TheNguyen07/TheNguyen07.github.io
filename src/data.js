@@ -1,11 +1,18 @@
 
 export const education = [
-  { school: "University of Tulsa", degree: "M.S. Computer Engineering", meta: "Advanced Studies", when: "Expected May 2028", gpa: "4.000" },
+  {
+  school: "University TBD",
+  degree: "M.S. Electrical Engineering",
+  meta: "Intended Graduate Studies | GEM Fellowship",
+  when: "Anticipated May 2028",
+  gpa: ""
+},
+  // { school: "University of Tulsa", degree: "M.S. Computer Engineering", meta: "Advanced Studies", when: "Expected May 2028", gpa: "4.000" },
   { school: "University of Tulsa", degree: "B.S. Electrical & Computer Engineering", meta: "Minors in Mathematics and Computer Science", when: "Expected May 2027", gpa: "4.000" },
   { school: "Union High School, Tulsa, Oklahoma", degree: "High School Diploma", meta: "Salutatorian", when: "May 2023", gpa: "4.96 (Weighted)" },
 ]
 
-export const courseworkNow = ["ECE Design Project II", "Neural Networks", "Advanced Electronics"]
+export const courseworkNow = ["ECE Design Project II", "Neural Networks", "Embedded Reverse Engineering", "Software Defined Radio", "In Sickness & In Health"]
 
 export const courseworkFall = ["General Chemistry I & Laboratory", "Information and Communication Systems", "ECE Design Project I", "Solid State Electric Device", "Engineering Economics"]
 
@@ -33,9 +40,10 @@ export const armory = [
       "JavaScript, HTML, CSS, Bootstrap",
       "Node.js, Angular, Kotlin",
       "Lua, RobotC",
-      "MATLAB, MIPS, VHDL",
+      "MATLAB, MIPS Assembly, AVR Assembly, VHDL",
       "SPICE",
       "Vue 3, Vuetify 3",
+      "Flask, Ansible",
       "LaTeX, Git"
     ]
   },
@@ -44,12 +52,15 @@ export const armory = [
     icon: "gem",
     items: [
       "Autodesk Inventor & Fusion 360",
-      "AutoCAD, KiCAD, Altium Designer",
+      "AutoCAD, KiCad, Altium Designer",
       "SOLIDWORKS",
       "MATLAB, Simulink, & Simscape",
-      "Hercules, VS Code, Xilinx",
+      "Hercules, VS Code, Xilinx, Microchip Studio",
       "GNU Radio, SDR++, HackRF, URH, Proxmark3",
       "Arduino IDE, Raspberry Pi, STM32",
+      "FPGA, RTOS, UART",
+      "OpenCV, Embedded AI, NanoEdge AI Studio",
+      "Hardware Reverse Engineering",
       "Microsoft Office 365, Google Workspace",
       "Soldering & Bench Tools",
       "Electrical Wiring, Circuit Analysis"
@@ -75,6 +86,15 @@ export const armory = [
 ]
 
 export const quests = [
+  {
+    org: "NCFI Laboratory, University of Tulsa",
+    when: "Fall 2026 – Present",
+    role: "Undergraduate Researcher",
+    text: [
+      "Designed and developed an adjustable gantry system to precisely position near-field magnetic probes, enabling repeatable electromagnetic measurements for non-invasive CPU state characterization and hardware performance analysis.",
+      "Developed AVR assembly code in Microchip Studio to coordinate FPGA-controlled clock suspension and register-state verification for impedance side-channel analysis."
+    ]
+  },
   {
     org: "U.S. Government, Washington D.C.",
     when: "Summer 2026",
@@ -180,24 +200,61 @@ export const feats = [
     ],
   },
   {
-    title: "STM32N6 Embedded AI UART Interface",
-    when: "Spring 2026",
-    images: [],
-    videos: [
+  title: "Raspberry Pi Prosthetic Hand",
+  when: "In Progress",
+  images: [],
+  text: "Developing a low-cost prosthetic hand using a Raspberry Pi and five servo motors for individual finger control.",
+  details: [
+    "Designing a prosthetic hand with five servo motors to independently control finger movement.",
+    "Developing Raspberry Pi-based software to coordinate servo actuation and finger positioning.",
+    "Exploring mechanical and electrical design considerations to improve functionality and affordability.",
+    "Planning to integrate computer vision-based hand tracking for real-time control of the prosthetic hand."
+  ],
+},
+{
+  title: "OpenCV Hand and Finger Tracking",
+  when: "In Progress",
+  images: [],
+  text: "Developing a computer vision system using Python and OpenCV to detect hand gestures and count extended fingers in real time.",
+  details: [
+    "Developing webcam-based hand detection and finger tracking.",
+    "Implementing gesture recognition to determine the number of extended fingers.",
+    "Exploring the translation of detected finger positions into individual servo motor commands.",
+    "Planning to integrate the computer vision system with a Raspberry Pi-controlled prosthetic hand."
+  ],
+},
+{
+  title: "J.A.R.V.I.S. My Personal Local AI Assistant",
+  when: "In Progress",
+  images: [],
+  text: "Developing a local AI-powered personal and engineering assistant using Python, Ollama, and locally hosted language models.",
+  details: [
+    "Developing a local AI assistant with natural language processing, persistent memory, and document retrieval with source citations.",
+    "Integrated engineering tools including MATLAB, Fusion 360, and Bambu Lab printer monitoring.",
+    "Developing a custom user interface with conversational interaction and voice recognition capabilities.",
+    "Exploring autonomous task execution, tool integration, response verification, and system performance optimization.",
+    "Prioritizing local processing, data privacy, and computational efficiency."
+  ],
+},
+  {
+  title: "STM32N6 Embedded AI UART Interface",
+  when: "Spring 2026",
+  images: [],
+  videos: [
     {
       src: `${import.meta.env.BASE_URL}images/AI_UART.mp4`,
       type: "video/mp4",
       caption: "STM32N6 Embedded AI UART Demonstration"
     }
   ],
-    text: "Built a C/Python webcam-to-STM32N6 object detection pipeline with UART communication, RTOS scheduling, and a desktop visualization interface.",
-    details: [
-      "Developed a PC-to-NUCLEO-N657X0-Q pipeline to stream webcam frames over UART for embedded object detection and receive detection results.",
-      "Implemented binary packets with frame metadata, CRC32 validation, ring-buffer packet parsing, RGB565-to-RGB888 conversion, and packetized detection responses.",
-      "Integrated RTOS task scheduling to coordinate UART communication, image processing, and AI inference.",
-      "Created a Python Tkinter and OpenCV GUI to capture and resize video frames, transfer data over serial, and overlay detection bounding boxes and inference results."
-    ],
-  },
+  text: "Developed a C and Python system that sends webcam images from a PC to an STM32N6 microcontroller for object detection.",
+  details: [
+    "Developed a C and Python system to transfer webcam images from a PC to an STM32N6 microcontroller for object detection.",
+    "Built UART communication to transfer images and detection results, with error checks to detect corrupted data.",
+    "Used an RTOS to organize communication, image processing, and AI tasks on the microcontroller.",
+    "Created a Python GUI to display webcam video and highlight detected objects with bounding boxes."
+  ],
+},
   {
     title: "FTC Robotics Autonomous Control System",
     when: "2022 – 2023",
@@ -358,12 +415,17 @@ export const activities = [
   {
     title: "Robotics Association of Tulsa Students (RATS) — Embedded Systems and Mechanical Lead",
     when: "Aug 2026 – Present",
-    text: "Serve on the National Underwater Robotics Team, leading embedded systems and mechanical work. Responsible for creating and protecting underwater electronics and systems, and overseeing principal calculations for robot construction."
+    text: "Serve as the Embedded Systems and Mechanical Lead for the National Underwater Robotics Team. Responsible for creating and protecting underwater electronics and systems, and overseeing the main calculations for robot construction."
   },
   {
     title: "IEEE TU Chapter — President",
     when: "May 2024 – Present",
-    text: "Led the university chapter, working with the Department Chair to help improve the college. Led professional development workshops on practical skills like resume writing and soldering. Secured participation from a wide range of industry professionals for networking events. Increased the ECE students industry internship opportunities and participation by 300%."
+    text: "Led the university chapter, working with the Department Chair to help improve the college. Led professional development workshops while engaging industry professionals for networking events. Increased ECE student participation in industry internship opportunities by 300%."
+  },
+  {
+    title: "Purdue Scalable Asymmetric Lifecycle Engagement (SCALE) — Trusted Artificial Intelligence Group",
+    when: "Feb 2025 – Present",
+    text: "Member of the SCALE Trusted Artificial Intelligence Group."
   },
   {
     title: "Student Government Association Senator",
