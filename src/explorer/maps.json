@@ -1,0 +1,284 @@
+{
+  "rev": "2bc211ee968eef5706857a171e68c199ae47c80f",
+  "years": [
+    {
+      "year": -3000,
+      "filename": "world_bc3000.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -2000,
+      "filename": "world_bc2000.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -1500,
+      "filename": "world_bc1500.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -1000,
+      "filename": "world_bc1000.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -700,
+      "filename": "world_bc700.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -500,
+      "filename": "world_bc500.geojson",
+      "local": true
+    },
+    {
+      "year": -400,
+      "filename": "world_bc400.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -323,
+      "filename": "world_bc323.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -300,
+      "filename": "world_bc300.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -200,
+      "filename": "world_bc200.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -100,
+      "filename": "world_bc100.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": -1,
+      "filename": "world_bc1.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 100,
+      "filename": "world_100.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 200,
+      "filename": "world_200.geojson",
+      "local": true
+    },
+    {
+      "year": 300,
+      "filename": "world_300.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 400,
+      "filename": "world_400.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 500,
+      "filename": "world_500.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 600,
+      "filename": "world_600.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 700,
+      "filename": "world_700.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 800,
+      "filename": "world_800.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 900,
+      "filename": "world_900.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1000,
+      "filename": "world_1000.geojson",
+      "local": true
+    },
+    {
+      "year": 1100,
+      "filename": "world_1100.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1200,
+      "filename": "world_1200.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1279,
+      "filename": "world_1279.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1300,
+      "filename": "world_1300.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1400,
+      "filename": "world_1400.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1492,
+      "filename": "world_1492.geojson",
+      "local": true
+    },
+    {
+      "year": 1500,
+      "filename": "world_1500.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1530,
+      "filename": "world_1530.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1600,
+      "filename": "world_1600.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1650,
+      "filename": "world_1650.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1700,
+      "filename": "world_1700.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1715,
+      "filename": "world_1715.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1783,
+      "filename": "world_1783.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1800,
+      "filename": "world_1800.geojson",
+      "local": true
+    },
+    {
+      "year": 1815,
+      "filename": "world_1815.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1878,
+      "filename": "world_1878.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1880,
+      "filename": "world_1880.geojson",
+      "local": false,
+      "packed": true
+    },
+    {
+      "year": 1900,
+      "filename": "world_1900.geojson",
+      "local": false
+    },
+    {
+      "year": 1914,
+      "filename": "world_1914.geojson",
+      "local": true
+    },
+    {
+      "year": 1920,
+      "filename": "world_1920.geojson",
+      "local": false
+    },
+    {
+      "year": 1930,
+      "filename": "world_1930.geojson",
+      "local": false
+    },
+    {
+      "year": 1938,
+      "filename": "world_1938.geojson",
+      "local": false
+    },
+    {
+      "year": 1945,
+      "filename": "world_1945.geojson",
+      "local": false
+    },
+    {
+      "year": 1960,
+      "filename": "world_1960.geojson",
+      "local": true
+    },
+    {
+      "year": 1994,
+      "filename": "world_1994.geojson",
+      "local": false
+    },
+    {
+      "year": 2000,
+      "filename": "world_2000.geojson",
+      "local": false
+    },
+    {
+      "year": 2010,
+      "filename": "world_2010.geojson",
+      "local": false
+    }
+  ]
+}

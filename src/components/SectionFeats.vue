@@ -110,7 +110,7 @@ function toggle(title) {
                       class="feat-video"
                       controls
                       playsinline
-                      preload="metadata"
+                      preload="none"
                     >
                       <source
                         :src="video.src"
