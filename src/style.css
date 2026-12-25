@@ -88,7 +88,7 @@ nav.ribbon a.nav-link:hover{ color:var(--gold-bright); border-color:var(--gold);
 .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(2){ opacity:0; }
 .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
 
-@media (max-width:860px){
+@media (max-width:1320px){
   nav.ribbon .inner{ position:relative; flex-wrap:nowrap; }
   .brand{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   .nav-toggle{ display:flex; }

@@ -5,3 +5,7 @@ dist
 README_copy.md
 .github\workflows\deploy.yml
 *.yml
+
+.env
+.env.*
+!.env.example

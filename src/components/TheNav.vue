@@ -13,6 +13,7 @@ const links = [
   { href: '#feats', label: 'Craftship' },
   { href: '#activities', label: 'Guilds' },
   { href: '#honors', label: 'Honors' },
+  { href: '#/explorer', label: 'Atlas' },
 ]
 
 // Points at /public/resume.pdf — see README "Updating your resume" to swap the file.
